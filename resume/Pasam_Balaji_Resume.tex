@@ -3,7 +3,7 @@
 \usepackage[top=0.35in,bottom=0.35in,left=0.48in,right=0.48in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern}
+\usepackage{tgtermes}
 \usepackage{xcolor}
 \usepackage{titlesec}
 \usepackage{enumitem}
@@ -29,14 +29,14 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 
-% Section heading: extracted reference blue with clean rule placed below descenders
+% Section heading: extracted reference blue, bold Times-style headings with clean rule
 \titleformat{\section}
-  {\color{AccentBlue}\large\bfseries}
+  {\color{AccentBlue}\fontsize{11.5}{13.5}\selectfont\bfseries}
   {}
   {0em}
   {}
-  [\vspace{1pt}{\color{AccentBlue}\titlerule[0.8pt]}]
-\titlespacing*{\section}{0pt}{5.5pt}{3pt}
+  [\vspace{1.5pt}{\color{AccentBlue}\titlerule[0.9pt]}]
+\titlespacing*{\section}{0pt}{5.5pt}{3.5pt}
 
 % Consistent bullet alignment
 \setlist[itemize]{leftmargin=1.2em, itemsep=1pt, parsep=0pt, topsep=1.5pt}
