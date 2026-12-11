@@ -10,10 +10,12 @@
 \usepackage{tabularx}
 \usepackage[hidelinks]{hyperref}
 
-% Deep dark navy accent color
-\definecolor{AccentBlue}{RGB}{8,40,78}
-\definecolor{LinkBlue}{RGB}{8,40,78}
-\definecolor{MutedGray}{RGB}{60,70,84}
+% Exact colors extracted from Vaishnavi_Kistapuram_Resume.pdf
+% Blue: #1A5A9E (0.102, 0.3529, 0.6196) | Body: #111111 | Muted: #444444
+\definecolor{AccentBlue}{RGB}{26,90,158}
+\definecolor{LinkBlue}{RGB}{26,90,158}
+\definecolor{BodyText}{RGB}{17,17,17}
+\definecolor{MutedGray}{RGB}{68,68,68}
 
 \hypersetup{
   colorlinks=true,
@@ -27,13 +29,13 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
 
-% Section heading: deep dark navy bold title with clean rule placed below descenders
+% Section heading: extracted reference blue with clean rule placed below descenders
 \titleformat{\section}
   {\color{AccentBlue}\large\bfseries}
   {}
   {0em}
   {}
-  [\vspace{1pt}{\color{AccentBlue}\titlerule[0.6pt]}]
+  [\vspace{1pt}{\color{AccentBlue}\titlerule[0.8pt]}]
 \titlespacing*{\section}{0pt}{5.5pt}{3pt}
 
 % Consistent bullet alignment
@@ -51,6 +53,7 @@
 }
 
 \begin{document}
+\color{BodyText}
 
 % ==================== HEADER ====================
 \begin{center}
