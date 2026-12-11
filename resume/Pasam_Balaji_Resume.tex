@@ -10,10 +10,10 @@
 \usepackage{tabularx}
 \usepackage[hidelinks]{hyperref}
 
-% Accent color matching the reference resume template
-\definecolor{AccentBlue}{RGB}{31,78,121}
-\definecolor{LinkBlue}{RGB}{24,90,148}
-\definecolor{MutedGray}{RGB}{75,85,99}
+% Deep dark navy accent color
+\definecolor{AccentBlue}{RGB}{8,40,78}
+\definecolor{LinkBlue}{RGB}{8,40,78}
+\definecolor{MutedGray}{RGB}{60,70,84}
 
 \hypersetup{
   colorlinks=true,
@@ -26,30 +26,28 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0pt}
-\hyphenpenalty=10000
-\exhyphenpenalty=10000
 
-% Section heading style: bold AccentBlue title with full-width thin rule
+% Section heading: deep dark navy bold title with clean rule placed below descenders
 \titleformat{\section}
   {\color{AccentBlue}\large\bfseries}
   {}
   {0em}
   {}
-  [\vspace{-4pt}\color{AccentBlue}\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
+  [\vspace{1pt}{\color{AccentBlue}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{5.5pt}{3pt}
 
-% Compact bullet list
-\setlist[itemize]{leftmargin=1.15em, itemsep=1pt, parsep=0pt, topsep=1.5pt}
+% Consistent bullet alignment
+\setlist[itemize]{leftmargin=1.2em, itemsep=1pt, parsep=0pt, topsep=1.5pt}
 
 % Reusable helpers
 \newcommand{\projectHeader}[4]{%
-  \textbf{#1} \hfill {\small \href{#3}{Live} \,|\, \href{#4}{Code}}\\[-1pt]
-  {\small\itshape\color{MutedGray} #2}\vspace{1pt}%
+  \noindent\textbf{#1} \hfill {\small \href{#3}{Live} \textcolor{black}{|} \href{#4}{Code}}\\[0.5pt]
+  {\small\itshape\color{MutedGray} #2}\par\vspace{1pt}%
 }
 
 \newcommand{\eduRow}[3]{%
-  \textbf{#1} \hfill #2\\[-1pt]
-  #3\par\vspace{2.5pt}%
+  \noindent\textbf{#1} \hfill #2\\[0.5pt]
+  #3\par\vspace{2pt}%
 }
 
 \begin{document}
@@ -73,9 +71,9 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
 
 % ==================== EXPERIENCE ====================
 \section*{Professional Experience}
-\textbf{AI/ML Developer \,|\, SmartGrow Infotech} \hfill 6 Months
+\noindent\textbf{AI/ML Developer \,|\, SmartGrow Infotech} \hfill 6 Months
 \begin{itemize}
-  \item Worked on AI/ML projects involving model development, training, testing, and fine-tuning to support project requirements.
+  \item Worked on AI/ML projects involving model development, training, testing, and fine-tuning for client deliverables.
   \item Performed data preparation, cleaning, and preprocessing to structure datasets for machine learning workflows.
   \item Experimented with machine learning models and evaluated performance across multiple problem statements.
 \end{itemize}
@@ -83,7 +81,7 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
 % ==================== SKILLS ====================
 \section*{Technical Skills}
 \renewcommand{\arraystretch}{1.12}
-\begin{tabularx}{\textwidth}{@{}l@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
+\begin{tabularx}{\textwidth}{@{}l@{\hspace{1.2em}}>{\raggedright\arraybackslash}X@{}}
   \textbf{Programming Languages} & Python, SQL \\
   \textbf{AI \& Machine Learning} & Supervised Learning, Unsupervised Learning, Classification, Regression, Model Training, Model Evaluation, scikit-learn \\
   \textbf{Data Science} & NumPy, Pandas, Data Cleaning, Data Preprocessing, Exploratory Data Analysis \\
@@ -103,9 +101,9 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
   {https://github.com/BALAJIPASAM099/neurosql}
 \begin{itemize}
   \item Converts plain-English questions into validated, dialect-aware SQL queries with RAG schema retrieval and self-correction.
-  \item Supports SQLite, MySQL, PostgreSQL, and CSV/Excel uploads with a Schema Explorer, charts, and CSV, Excel, JSON, and PDF export.
+  \item Supports SQLite, MySQL, PostgreSQL, and CSV/Excel uploads with Schema Explorer, charts, and multi-format exports.
 \end{itemize}
-\vspace{2pt}
+\vspace{2.5pt}
 
 \projectHeader
   {MedExplain-RAG: Explainable Medical Assistant}
@@ -113,10 +111,10 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
   {https://medexplain-rag-czrp.onrender.com}
   {https://github.com/BALAJIPASAM099/medexplain-rag}
 \begin{itemize}
-  \item Answers health queries from a curated medical knowledge base using FAISS semantic retrieval, citations, and rule-based triage.
+  \item Answers health queries from a medical knowledge base using FAISS semantic retrieval, citations, and rule-based triage.
   \item Supports multimodal text and image analysis with transparent symptom-to-evidence scoring and safety-gated guidance.
 \end{itemize}
-\vspace{2pt}
+\vspace{2.5pt}
 
 \projectHeader
   {TrustShield AI: UPI, SMS and QR Fraud Detection}
@@ -124,10 +122,10 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
   {https://trustshield-ai-8eql.onrender.com}
   {https://github.com/BALAJIPASAM099/trustshield-ai}
 \begin{itemize}
-  \item Scores suspicious SMS messages, QR codes, and UPI requests from 0 to 100 and explains risks in English, Hindi, and Telugu.
+  \item Scores suspicious SMS, QR codes, and UPI requests from 0 to 100, explaining risks in English, Hindi, and Telugu.
   \item Combines trained ML classifiers with rule-based checks and Gemini vision/chat analysis behind a REST API.
 \end{itemize}
-\vspace{2pt}
+\vspace{2.5pt}
 
 \projectHeader
   {PrepIQ: AI Placement Preparation Platform}
@@ -135,7 +133,7 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
   {https://prepiq-dpz5.onrender.com}
   {https://github.com/BALAJIPASAM099/prepiq}
 \begin{itemize}
-  \item Unifies aptitude practice, judged coding challenges, AI mock interviews, and resume-to-JD matching into a Readiness Score.
+  \item Unifies aptitude practice, judged coding, AI mock interviews, and resume-to-JD matching into a Readiness Score.
   \item Includes gamified XP streaks, job application tracking, and a role-based placement officer analytics dashboard.
 \end{itemize}
 
@@ -143,7 +141,7 @@ AI/ML Developer with 6 months of professional experience at SmartGrow Infotech b
 \section*{Education}
 \eduRow{B.Tech -- Computer Science and Engineering}{2025}{Sri Venkateswara College of Engineering \& Technology, Chittoor}
 \eduRow{Intermediate}{2020}{Sri Chaithanya Junior College, Nellore}
-\textbf{SSC} \hfill 2018\\[-1pt]
+\noindent\textbf{SSC} \hfill 2018\\[0.5pt]
 Don Bosco EM High School\par
 
 % ==================== LANGUAGES ====================
