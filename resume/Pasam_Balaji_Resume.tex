@@ -1,0 +1,153 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[top=0.35in,bottom=0.35in,left=0.48in,right=0.48in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+% Accent color matching the reference resume template
+\definecolor{AccentBlue}{RGB}{31,78,121}
+\definecolor{LinkBlue}{RGB}{24,90,148}
+\definecolor{MutedGray}{RGB}{75,85,99}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=LinkBlue,
+  linkcolor=LinkBlue,
+  pdftitle={Pasam Balaji - Resume},
+  pdfauthor={Pasam Balaji}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Section heading style: bold AccentBlue title with full-width thin rule
+\titleformat{\section}
+  {\color{AccentBlue}\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\vspace{-4pt}\color{AccentBlue}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+
+% Compact bullet list
+\setlist[itemize]{leftmargin=1.15em, itemsep=1pt, parsep=0pt, topsep=1.5pt}
+
+% Reusable helpers
+\newcommand{\projectHeader}[4]{%
+  \textbf{#1} \hfill {\small \href{#3}{Live} \,|\, \href{#4}{Code}}\\[-1pt]
+  {\small\itshape\color{MutedGray} #2}\vspace{1pt}%
+}
+
+\newcommand{\eduRow}[3]{%
+  \textbf{#1} \hfill #2\\[-1pt]
+  #3\par\vspace{2.5pt}%
+}
+
+\begin{document}
+
+% ==================== HEADER ====================
+\begin{center}
+  {\LARGE\bfseries Pasam Balaji}\\[3pt]
+  {\small
+    Andhra Pradesh, India \;\textbar\; +91 9502164965 \;\textbar\;
+    \href{mailto:balajipasam099@gmail.com}{balajipasam099@gmail.com}\\[1.5pt]
+    \href{https://www.linkedin.com/in/pasam-balaji}{LinkedIn/pasam-balaji} \;\textbar\;
+    \href{https://github.com/BALAJIPASAM099}{github.com/BALAJIPASAM099} \;\textbar\;
+    Portfolio: \href{https://balajipasam099.github.io}{balajipasam099.github.io}
+  }
+\end{center}
+\vspace{-5pt}
+
+% ==================== SUMMARY ====================
+\section*{Professional Summary}
+AI/ML Developer with 6 months of professional experience at SmartGrow Infotech building machine learning and Generative AI applications. Skilled in Python, data preprocessing, model training, evaluation, and fine-tuning, as well as designing and deploying LLM and Retrieval-Augmented Generation (RAG) systems with Flask, FastAPI, SQL, and Docker.
+
+% ==================== EXPERIENCE ====================
+\section*{Professional Experience}
+\textbf{AI/ML Developer \,|\, SmartGrow Infotech} \hfill 6 Months
+\begin{itemize}
+  \item Worked on AI/ML projects involving model development, training, testing, and fine-tuning to support project requirements.
+  \item Performed data preparation, cleaning, and preprocessing to structure datasets for machine learning workflows.
+  \item Experimented with machine learning models and evaluated performance across multiple problem statements.
+\end{itemize}
+
+% ==================== SKILLS ====================
+\section*{Technical Skills}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\textwidth}{@{}l@{\hspace{1em}}>{\raggedright\arraybackslash}X@{}}
+  \textbf{Programming Languages} & Python, SQL \\
+  \textbf{AI \& Machine Learning} & Supervised Learning, Unsupervised Learning, Classification, Regression, Model Training, Model Evaluation, scikit-learn \\
+  \textbf{Data Science} & NumPy, Pandas, Data Cleaning, Data Preprocessing, Exploratory Data Analysis \\
+  \textbf{Deep Learning} & Neural Networks, TensorFlow, Keras \\
+  \textbf{Generative AI} & Large Language Models (LLMs), Prompt Engineering, Embeddings, Retrieval-Augmented Generation (RAG), FAISS, Gemini API \\
+  \textbf{Backend \& Databases} & Flask, FastAPI, REST APIs, PostgreSQL, MySQL, SQLite, SQLAlchemy \\
+  \textbf{Deployment \& Tools} & Docker, Git, GitHub, Render, VS Code \\
+\end{tabularx}
+
+% ==================== PROJECTS ====================
+\section*{Projects}
+
+\projectHeader
+  {NeuroSQL: Natural Language to SQL}
+  {Python, Flask, Gemini API, RAG, SQLite, MySQL, PostgreSQL}
+  {https://neurosql-mme3.onrender.com}
+  {https://github.com/BALAJIPASAM099/neurosql}
+\begin{itemize}
+  \item Converts plain-English questions into validated, dialect-aware SQL queries with RAG schema retrieval and self-correction.
+  \item Supports SQLite, MySQL, PostgreSQL, and CSV/Excel uploads with a Schema Explorer, charts, and CSV, Excel, JSON, and PDF export.
+\end{itemize}
+\vspace{2pt}
+
+\projectHeader
+  {MedExplain-RAG: Explainable Medical Assistant}
+  {Python, Flask, FAISS, RAG, Gemini API, scikit-learn}
+  {https://medexplain-rag-czrp.onrender.com}
+  {https://github.com/BALAJIPASAM099/medexplain-rag}
+\begin{itemize}
+  \item Answers health queries from a curated medical knowledge base using FAISS semantic retrieval, citations, and rule-based triage.
+  \item Supports multimodal text and image analysis with transparent symptom-to-evidence scoring and safety-gated guidance.
+\end{itemize}
+\vspace{2pt}
+
+\projectHeader
+  {TrustShield AI: UPI, SMS and QR Fraud Detection}
+  {Python, Flask, scikit-learn, Gemini API, SQLite, PostgreSQL}
+  {https://trustshield-ai-8eql.onrender.com}
+  {https://github.com/BALAJIPASAM099/trustshield-ai}
+\begin{itemize}
+  \item Scores suspicious SMS messages, QR codes, and UPI requests from 0 to 100 and explains risks in English, Hindi, and Telugu.
+  \item Combines trained ML classifiers with rule-based checks and Gemini vision/chat analysis behind a REST API.
+\end{itemize}
+\vspace{2pt}
+
+\projectHeader
+  {PrepIQ: AI Placement Preparation Platform}
+  {Python, Flask, PostgreSQL, Gemini API, Docker, Tailwind CSS}
+  {https://prepiq-dpz5.onrender.com}
+  {https://github.com/BALAJIPASAM099/prepiq}
+\begin{itemize}
+  \item Unifies aptitude practice, judged coding challenges, AI mock interviews, and resume-to-JD matching into a Readiness Score.
+  \item Includes gamified XP streaks, job application tracking, and a role-based placement officer analytics dashboard.
+\end{itemize}
+
+% ==================== EDUCATION ====================
+\section*{Education}
+\eduRow{B.Tech -- Computer Science and Engineering}{2025}{Sri Venkateswara College of Engineering \& Technology, Chittoor}
+\eduRow{Intermediate}{2020}{Sri Chaithanya Junior College, Nellore}
+\textbf{SSC} \hfill 2018\\[-1pt]
+Don Bosco EM High School\par
+
+% ==================== LANGUAGES ====================
+\section*{Languages}
+Telugu \;\textbar\; English
+
+\end{document}
